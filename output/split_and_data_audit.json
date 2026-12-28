@@ -1,0 +1,19 @@
+{
+  "total_rows": 13169,
+  "missing_tweet": 0,
+  "missing_hs": 0,
+  "class_0_non_hs": 7608,
+  "class_1_hs": 5561,
+  "exact_duplicate_rows": 146,
+  "conflicting_unique_tweets": 8,
+  "empty_after_clean_total": 36,
+  "split_sizes": {
+    "train": 9219,
+    "val": 1975,
+    "test": 1975
+  },
+  "val_clean_overlap_with_train": 39,
+  "val_clean_overlap_pct": 1.9746835443037976,
+  "test_clean_overlap_with_train": 30,
+  "test_clean_overlap_pct": 1.5189873417721518
+}

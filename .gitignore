@@ -1,0 +1,19 @@
+# Model weights (terlalu besar untuk GitHub >100MB; simpan di Google Drive kelompok)
+output/indobert_finetuned/
+outputs_kel3_e2/indobert_finetuned/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
